@@ -1,5 +1,5 @@
 
-![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/bfde3822-ecf3-4f39-be47-daddb09df141)
+<img width: "100" https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/bfde3822-ecf3-4f39-be47-daddb09df141>
 
 ![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/c755c317-dc7d-45dc-a31c-32fa5e8da9e4)
 
