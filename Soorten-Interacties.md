@@ -43,3 +43,12 @@
 **// Interactie 8:**
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/70be448b-9b4c-4b72-a699-c52e4c90d8ed">
+
+***
+
+**// Interactie 9:**
+
+***
+
+**// Interactie 10:**
+
