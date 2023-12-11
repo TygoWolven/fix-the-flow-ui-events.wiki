@@ -11,6 +11,6 @@
 
 ![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/28a85504-f16b-4068-ae27-903fb8303d4f)
 
-![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/8a602cfc-1865-458a-82a4-d74633336e81)
+![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/9cad301e-d0dd-40b3-86a0-df98bdd60074)
 
 ![Nieuw project (4)](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/cd3f2712-f4f7-45cf-8029-c5ad99db12d4)
