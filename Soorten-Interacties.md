@@ -12,34 +12,34 @@
 
 **// Interactie 3:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/76a24ad5-2fc4-4615-8473-0751c19521b1">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/fc5934dc-48f5-4648-b568-20d1a549f898">
 
 ***
 
 **// Interactie 4:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/50680f57-d04f-40f6-ba3d-ea910715a300">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/a499ebaa-98a8-4c60-b3d9-771171e4f0b9">
 
 ***
 
 **// Interactie 5:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/7c64e44c-52c5-46ea-8781-66baa660848e">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/9ba9b770-6e14-44e8-867f-e8b1aa2ae59f">
 
 ***
 
 **// Interactie 6:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/6b9bff24-1771-42cd-86a1-63b9a9b7884c">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/f6ee5049-1fc1-4faa-8292-a8928201a011">
 
 ***
 
 **// Interactie 7:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/9cad301e-d0dd-40b3-86a0-df98bdd60074">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/1f296e9f-1202-4b8a-b1e2-f9dc03533009">
 
 ***
 
 **// Interactie 8:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/cd3f2712-f4f7-45cf-8029-c5ad99db12d4">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/70be448b-9b4c-4b72-a699-c52e4c90d8ed">
