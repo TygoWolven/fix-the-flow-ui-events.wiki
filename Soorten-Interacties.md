@@ -6,7 +6,7 @@
 
 **// Interactie 2:**
 
-<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/c755c317-dc7d-45dc-a31c-32fa5e8da9e4">
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/1d6232b2-833a-4a39-b3c1-d333d97508e8">
 
 ***
 
