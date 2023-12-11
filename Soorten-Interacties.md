@@ -1,6 +1,6 @@
 **// Interactie 1:**
 
-![image](https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/d0326cb1-7569-4e9f-a8d5-d38cf6618a28)
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/d0326cb1-7569-4e9f-a8d5-d38cf6618a28">
 
 ***
 
