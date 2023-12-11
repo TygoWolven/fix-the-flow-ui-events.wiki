@@ -1,9 +1,11 @@
 // Interactie 1:
+
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/bfde3822-ecf3-4f39-be47-daddb09df141">
 
 ***
 
 // Interactie 2:
+
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/c755c317-dc7d-45dc-a31c-32fa5e8da9e4">
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/76a24ad5-2fc4-4615-8473-0751c19521b1">
