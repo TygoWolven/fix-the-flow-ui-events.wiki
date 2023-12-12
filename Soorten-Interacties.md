@@ -42,7 +42,7 @@ Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kl
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/f6ee5049-1fc1-4faa-8292-a8928201a011">
 
-Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "blur" op de button uitvoert, verandert deze van kleur.
 
 ***
 
@@ -50,7 +50,7 @@ Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kl
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/1f296e9f-1202-4b8a-b1e2-f9dc03533009">
 
-Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "mouseout" op de button uitvoert, verandert deze van kleur.
 
 ***
 
@@ -58,7 +58,7 @@ Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kl
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/70be448b-9b4c-4b72-a699-c52e4c90d8ed">
 
-Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "keyup" op de button uitvoert, verandert deze van kleur.
 
 ***
 
@@ -66,9 +66,11 @@ Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kl
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/4810ca55-8063-471e-a981-6da9d65082f9">
 
-Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "keydown" op de button uitvoert, verandert deze van kleur.
 
 ***
 
 **// Interactie 10:**
+
+Zodra je als event een "load" op de button uitvoert, verandert deze van kleur.
 
