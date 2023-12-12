@@ -42,7 +42,7 @@ Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kl
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/f6ee5049-1fc1-4faa-8292-a8928201a011">
 
-Zodra je als event een "blur" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "mouseleave" op de button uitvoert, verandert deze van kleur.
 
 ***
 
