@@ -72,5 +72,5 @@ Zodra je als event een "keydown" op de button uitvoert, verandert deze van kleur
 
 **// Interactie 10:**
 
-Zodra je als event een "load" op de button uitvoert, verandert deze van kleur.
+Zodra je als event een "mousedown" op de button uitvoert, verandert deze van kleur.
 
