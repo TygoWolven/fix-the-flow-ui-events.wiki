@@ -1,6 +1,7 @@
 **// Interactie 1:**
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/d0326cb1-7569-4e9f-a8d5-d38cf6618a28">
+
 Zodra je als event een "click" op de button uitvoert, verandert deze van kleur.
 
 ***
@@ -9,11 +10,15 @@ Zodra je als event een "click" op de button uitvoert, verandert deze van kleur.
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/1d6232b2-833a-4a39-b3c1-d333d97508e8">
 
+Zodra je als event een "dblclick" op de button uitvoert, verandert deze van kleur.
+
 ***
 
 **// Interactie 3:**
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/fc5934dc-48f5-4648-b568-20d1a549f898">
+
+Zodra je als event een "mouseover" op de button uitvoert, verandert deze van kleur.
 
 ***
 
@@ -21,11 +26,15 @@ Zodra je als event een "click" op de button uitvoert, verandert deze van kleur.
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/a499ebaa-98a8-4c60-b3d9-771171e4f0b9">
 
+Zodra je als event een "wheel" op de button uitvoert, verandert deze van kleur.
+
 ***
 
 **// Interactie 5:**
 
 <img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/9ba9b770-6e14-44e8-867f-e8b1aa2ae59f">
+
+Zodra je als event een "mouseenter" op de button uitvoert, verandert deze van kleur.
 
 ***
 
