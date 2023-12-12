@@ -72,5 +72,7 @@ Zodra je als event een "keydown" op de button uitvoert, verandert deze van kleur
 
 **// Interactie 10:**
 
+<img width="500" src="https://github.com/TygoWolven/fix-the-flow-ui-events/assets/144010858/4940dd96-2753-4fa7-9ef1-cc85c163aa32">
+
 Zodra je als event een "mousedown" op de button uitvoert, verandert deze van kleur.
 
